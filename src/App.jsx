@@ -32,7 +32,7 @@ function App() {
 						<UsersList />
 					</Col>
 				</Row>
-				<Catalog />
+			
 				<Row className='g-4 my-2'>
 					<Col lg={6}>
 						<Counter />
