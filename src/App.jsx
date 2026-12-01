@@ -1,14 +1,10 @@
 import './App.css';
 import { Container, Row, Col } from 'react-bootstrap';
-{
-	/* import del components */
-}
 import Regards from './components/Regards';
 import Footer from './components/fixedComponents/Footer';
 import Header from './components/fixedComponents/Header';
 import UsersList from './components/UsersList';
 import Counter from './components/Counter';
-import Lamp from './components/Lamp';
 import Catalog from './components/Catalog';
 
 function App() {
@@ -32,13 +28,16 @@ function App() {
 						<UsersList />
 					</Col>
 				</Row>
-			
 				<Row className='g-4 my-2'>
 					<Col lg={6}>
 						<Counter />
 					</Col>
-					<Col lg={6}>
-						<Lamp />
+				</Row>
+
+				{/* Nuova riga per visualizzare il catalogo */}
+				<Row className='my-4'>
+					<Col>
+						<Catalog />
 					</Col>
 				</Row>
 			</Container>

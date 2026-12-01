@@ -1,5 +1,8 @@
 import { Component } from 'react';
-import { Button, ButtonGroup, Card, Col, Row } from 'react-bootstrap';
+import { Row, Col, Card, Badge } from 'react-bootstrap';
+import books from './data/fantasy.json';
+import { Row, Col, Card, Badge } from 'react-bootstrap';
+import books from './data/fantasy.json';
 
 const products = [
 	{
